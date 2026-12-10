@@ -1,1 +1,2 @@
-# winning-hand-media-signature
+# Winning Hand Media email signature
+Upload all files and the assets folder to the root of a public GitHub repository named `winning-hand-media-signature`. Enable Settings > Pages > Deploy from a branch > main > /(root). Open the Pages URL and use Copy signature or Download HTML. The installer converts relative asset paths to absolute URLs on the hosted page. Public repository and Pages content can be viewed by anyone. Test a sent email before rollout; recipient software may block remote images.
